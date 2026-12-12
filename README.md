@@ -49,7 +49,7 @@ A Lifelong Learner: I am currently diving deep into Psychology. Understanding hu
 
 ## My Webpage
 
-[Marcus Rambal Preston](https://ejemplo.com](https://personal-webpage-z7ll.vercel.app/))
+[Marcus](https://personal-webpage-z7ll.vercel.app/)
 
 
 ## Contact
